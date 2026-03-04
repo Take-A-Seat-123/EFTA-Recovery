@@ -1,0 +1,477 @@
+{
+  "description": "67 EFTA documents genuinely purged from DOJ S3 storage (HTTP 404)",
+  "count": 67,
+  "generated": "2026-03-01T02:22:57.698Z",
+  "note": "These files were not just unlinked from the index — they were deleted from the underlying Amazon S3 bucket. Recovery requires Wayback Machine, PACER, torrent archives, or FOIA requests.",
+  "files": [
+    {
+      "eftaId": "EFTA00120676",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00120676.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00173059",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00173059.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00173124",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00173124.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00176235",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00176235.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00177459",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00177459.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00180509",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00180509.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00193199",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00193199.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00208283",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00208283.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00230786",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00230786.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00235023",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00235023.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00240397",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00240397.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00244454",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00244454.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00245252",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00245252.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00245466",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00245466.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00345004",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00345004.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00582589",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00582589.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00698952",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00698952.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00779606",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00779606.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA00804385",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00804385.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01133039",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01133039.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01138399",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01138399.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01139379",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01139379.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01140150",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01140150.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01141983",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01141983.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01145629",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01145629.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01149993",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01149993.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01154455",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01154455.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01158328",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01158328.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01164443",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01164443.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01165536",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01165536.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01168584",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01168584.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01171694",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01171694.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01184280",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01184280.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01184282",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01184282.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01185138",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01185138.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01187541",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01187541.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01187589",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01187589.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01188122",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01188122.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01192701",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01192701.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01192973",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01192973.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01194689",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01194689.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01230270",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01230270.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01230693",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01230693.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01236511",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01236511.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01236750",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01236750.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01242043",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01242043.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01250883",
+      "dataset": 9,
+      "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01250883.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01271775",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01271775.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01296860",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01296860.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01302113",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01302113.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01303474",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01303474.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01325306",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01325306.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01325494",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01325494.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01325692",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01325692.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01335806",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01335806.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01339374",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01339374.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01357387",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01357387.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01360061",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01360061.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01367726",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01367726.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01682027",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01682027.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01687456",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01687456.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA01701220",
+      "dataset": 10,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01701220.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA02270064",
+      "dataset": 11,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02270064.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA02276301",
+      "dataset": 11,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02276301.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA02287555",
+      "dataset": 11,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02287555.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA02730274",
+      "dataset": 12,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2012/EFTA02730274.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    },
+    {
+      "eftaId": "EFTA02730741",
+      "dataset": 12,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2012/EFTA02730741.pdf",
+      "status": 404,
+      "note": "Genuinely deleted from DOJ S3 storage"
+    }
+  ]
+}
